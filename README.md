@@ -16,8 +16,9 @@ inputs.passage-hm = { url = "github:bdelanghe/passage-hm"; inputs.nixpkgs.follow
 programs.passageStore.enable = true;   # storeDir / identity are options
 ```
 
-Importing from Apple Passwords means "Export All Passwords to File" — plaintext on disk. Delete it the moment the
-import (`pass import`) finishes; nothing here automates that step.
+There is no working import from Apple Passwords yet. `pass-import` cannot write a passage store, and passage has no
+import command. Do not use "Export All Passwords to File" until a way that works with passage is chosen: that file
+holds every password as plaintext on disk, and nothing here can take it in.
 
 ## Checks
 
