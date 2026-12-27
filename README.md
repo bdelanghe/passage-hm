@@ -8,7 +8,7 @@ so the store's git remote must be private.
 `programs.passageStore.enable` installs `passage`, `age` and `pass-import`, sets `PASSAGE_DIR`,
 `PASSAGE_IDENTITIES_FILE` and `PASSAGE_RECIPIENTS_FILE`, and at activation seeds `.age-recipients` with this
 machine's public key only if the file does not exist (never rewrites it: that would cut another machine out).
-The remote is yours to add (`passage git remote add …`).
+The git repository and its remote are yours to add (`passage git init`, then `passage git remote add …`).
 
 ```nix
 inputs.passage-hm = { url = "github:bdelanghe/passage-hm"; inputs.nixpkgs.follows = "nixpkgs"; inputs.home-manager.follows = "home-manager"; };
